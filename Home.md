@@ -16,4 +16,4 @@ Non-Functional Requirements (NFR)
 * NFR04: The system shall ensure secure payment processing → User payment information must be protected using encryption to prevent data theft
 * NFR05: The system interface shall be mobile-friendly
 
-[Go to System Overview page](../System-Overview)
+[Go to System Overview page](https://github.com/Nadiah7/FOSD.wiki.git)
